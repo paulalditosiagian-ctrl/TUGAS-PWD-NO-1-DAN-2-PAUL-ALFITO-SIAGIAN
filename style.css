@@ -1,0 +1,133 @@
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+/* ================= HEADER ================= */
+.header {
+  background: #bfe3e6;
+  display: flex;
+  align-items: center;
+  padding: 10px 20px;
+}
+.logo {
+  width: 80px;
+}
+.title {
+  width: 100%;
+  text-align: center;
+}
+.title h1 {
+  margin: 0;
+  font-size: 22px;
+}
+.title p {
+  margin: 2px 0 0;
+  font-size: 13px;
+}
+
+/* ================= SIDEBAR ================= */
+.sidebar {
+  padding: 10px;
+  border-right: 2px solid #aaa;
+}
+.sb-head {
+  background: #e6f3f5;
+  text-align: center;
+  font-weight: bold;
+  padding: 10px;
+  margin-bottom: 15px;
+}
+.sidebar a {
+  display: block;
+  background: #c0392b;
+  color: white;
+  text-decoration: none;
+  padding: 10px;
+  margin-bottom: 10px;
+  text-align: center;
+  font-size: 13px;
+}
+
+/* ================= MAIN ================= */
+.main {
+  padding-top: 40px;
+}
+.main h2 {
+  text-align: center;
+  margin-bottom: 30px;
+}
+.form {
+  width: 400px;
+  margin: auto;
+}
+.row {
+  display: flex;
+  margin-bottom: 15px;
+}
+.row label {
+  width: 80px;
+}
+.row input,
+.row textarea {
+  width: 250px;
+  padding: 6px;
+}
+textarea {
+  height: 90px;
+}
+
+/* ================= BUTTON ================= */
+.submit {
+  display: block;
+  margin: 20px auto 0;
+  padding: 8px 40px;
+  background: #4CAF50;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+/* ================= FOOTER ================= */
+.footer {
+  background: #bfe3e6;
+  text-align: center;
+  padding: 10px;
+  font-size: 13px;
+}
+
+/* ================= JADWAL KULIAH ================= */
+table.jadwal {
+  border-collapse: collapse;
+  margin: auto;
+  margin-top: 20px;
+}
+
+table.jadwal th,
+table.jadwal td {
+  border: 1px solid #555;
+  padding: 8px;
+  text-align: center;
+  font-size: 13px;
+}
+
+table.jadwal th {
+  background: #eee;
+}
+
+/* === WARNA SESUAI CONTOH GAMBAR === */
+.pink {
+  background-color: #f7c6c6;
+}
+
+.green {
+  background-color: #c8f2c8;
+}
+
+.blue {
+  background-color: #c7d3ff;
+}
+
+.yellow {
+  background-color: #f7e6a3;
+}
